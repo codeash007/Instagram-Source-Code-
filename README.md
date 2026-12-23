@@ -30,3 +30,7 @@ The archive collection does not currently declare a single license. Confirm the 
 ## Author
 
 Created by [Ashish Dubey](https://github.com/codeash007).
+
+## Archive structure
+
+See [ARCHIVE_MANIFEST.md](ARCHIVE_MANIFEST.md) for the verified archive inventory and maintenance status.
